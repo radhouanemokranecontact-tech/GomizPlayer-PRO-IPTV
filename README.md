@@ -61,7 +61,7 @@ GomizPlayer PRO IPTV is a modular Electron desktop player built for playing **yo
 - Xtream passwords encrypted with Electron `safeStorage`; PINs hashed with `scrypt` + `timingSafeEqual`; logs & diagnostics redacted.
 - **Signed updates**: `latest.yml` (Setup) and `portable-latest.yml` (Portable) carry an Ed25519 signature verified against the embedded public key before any download, with anti-rollback and a crash-detecting `UpdateGuard`.
 - Updates are checked automatically 8 s after launch; **downloading and installing require your confirmation** (no silent updates).
-- Telemetry is **disabled by default**. Asset hashes are published in `SHA256SUMS.txt`; vulnerabilities can be reported privately via [SECURITY.md](SECURITY.md). CI runs structure checks, typecheck, 49 tests and the Windows build on every push/PR.
+- Telemetry is **disabled by default**. Asset hashes are published in `SHA256SUMS.txt`; vulnerabilities can be reported privately via [SECURITY.md](SECURITY.md). GitHub Actions continuously verifies that published Release assets still match `SHA256SUMS.txt` and that both update manifests carry valid Ed25519 signatures.
 
 ### Install & updates
 | File | Notes |
@@ -122,7 +122,7 @@ npm run release
 - تشفير كلمات مرور Xtream عبر `safeStorage`، وتجزئة PIN بـ`scrypt` + `timingSafeEqual`، وتنظيف السجلات من الأسرار.
 - **تحديثات موقّعة**: `latest.yml` (Setup) و`portable-latest.yml` (Portable) يحملان توقيع Ed25519 يُتحقق منه قبل أي تنزيل، مع منع الرجوع للإصدارات الأقدم وحارس تراجع عند فشل الإقلاع.
 - يُتحقق من التحديث **تلقائياً عند الإقلاع بعد 8 ثوانٍ**، لكن **التنزيل والتثبيت يتطلبان موافقتك** (لا تحديث صامت).
-- القياس عن بُعد **معطّل افتراضياً**. بصمات الأصول منشورة في `SHA256SUMS.txt`، ويمكن الإبلاغ عن الثغرات بشكل خاص عبر [SECURITY.md](SECURITY.md). يشغّل CI فحص البنية وTypeScript و49 اختباراً وبناء Windows عند كل دفع/طلب سحب.
+- القياس عن بُعد **معطّل افتراضياً**. بصمات الأصول منشورة في `SHA256SUMS.txt`، ويمكن الإبلاغ عن الثغرات بشكل خاص عبر [SECURITY.md](SECURITY.md). تتحقق GitHub Actions دورياً من تطابق أصول الإصدار المنشورة مع `SHA256SUMS.txt` ومن صحة توقيع Ed25519 لملفي التحديث.
 
 ### التثبيت والتحديث
 | الملف | الملاحظة |

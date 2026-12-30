@@ -1,10 +1,12 @@
-name: CI
+name: CI — Release Integrity Guard
 
 on:
   push:
     branches: [main]
   pull_request:
   workflow_dispatch:
+  schedule:
+    - cron: '0 6 * * *'
 
 permissions:
   contents: read
@@ -14,10 +16,29 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  verify:
-    name: Structure, typecheck, tests and Windows build
-    runs-on: windows-latest
-    timeout-minutes: 45
+  governance:
+    name: Governance files present
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check required files
+        shell: bash
+        run: |
+          for f in SECURITY.md LICENSE README.md SHA256SUMS.txt docs/update-public-key.pem \
+                   docs/RELEASE_DESCRIPTION.md scripts/verify-release-integrity.mjs \
+                   .github/workflows/ci.yml .github/workflows/release.yml; do
+            test -s "$f" || { echo "Missing or empty: $f"; exit 1; }
+          done
+          echo "Governance files OK"
+
+  release-integrity:
+    name: Verify published assets & signed manifests
+    needs: governance
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -25,18 +46,7 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: '24'
-          cache: npm
-      - run: npm ci --no-audit --no-fund
-      - run: npm run check:structure
-      - run: npm run typecheck
-      - run: npm run test:contracts
-      - run: npm run build
-      - run: npx electron-builder --win --x64 --publish never
-      - run: node scripts/verify-build.mjs
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
-        with:
-          name: windows-build-unsigned
-          path: |
-            dist/*.exe
-            dist/latest.yml
-          if-no-files-found: error
+      - name: Verify SHA256SUMS.txt against Release digests and Ed25519 manifests
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/verify-release-integrity.mjs

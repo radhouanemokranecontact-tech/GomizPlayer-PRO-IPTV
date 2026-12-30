@@ -35,7 +35,9 @@
 ## 6.1) تحسينات الحوكمة المُضافة بعد المقارنة
 - `SECURITY.md`: سياسة أمان ثنائية اللغة، نطاق، إبلاغ خاص عبر GitHub Security Advisories، تدابير تصميمية، وقيود معروفة (غياب Authenticode).
 - `SHA256SUMS.txt` يُولَّد آلياً في `scripts/release.mjs` لكل أصول الإصدار الأربعة.
-- `.github/workflows/ci.yml` و`.github/workflows/release.yml`: فحص البنية وTypeScript و49 اختباراً وبناء Windows والتحقق من الأحجام/البصمات في CI، وتوقيع Manifest وتوليد Release عند دفع وسم `v*`، بصلاحيات دنيا وActions مثبّتة بـ SHA و`.github/workflows/release.yml` يستخدم Secret `GOMIZ_UPDATE_PRIVATE_KEY` خارج مساحة العمل.
+- `SHA256SUMS.txt` في جذر المستودع وفي Release `v2.0.14` (بصمات الأصول الأربعة، مطابقة لـ `digest` الذي يُبلّغ عنه GitHub لكل أصل).
+- `docs/update-public-key.pem`: المفتاح العام فقط (آمن للنشر) للتحقق من توقيع Manifestات في CI.
+- `.github/workflows/ci.yml` و`.github/workflows/release.yml`: **حارس سلامة الإصدار** (لأن المستودع ينشر النسخة المبنية فقط لا الكود المصدري المغلق): يتحقق من وجود ملفات الحوكمة، ويطابق بصمات أصول Release مع `SHA256SUMS.txt`، ويتحقق من توقيع Ed25519 لملفي `latest.yml` و`portable-latest.yml` عبر `scripts/verify-release-integrity.mjs` بلا أي تبعيات npm، بصلاحيات دنيا وActions مثبّتة بـ SHA وجدولة يومية. البناء والتوقيع المحلي يتمّان عبر `npm run release` من شجرة المصدر الخاصة.
 
 ## 7) ملاحظة قانونية
 الوصف يوضّح أن الترخيص **مغلق (All Rights Reserved / UNLICENSED)**، وأن ملفات Windows غير موقّعة بـ Authenticode (تحذير SmartScreen متوقع)، بينما ملفات التحديث موقّعة Ed25519 ومحمية بـ`sha512`.

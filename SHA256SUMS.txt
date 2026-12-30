@@ -1,0 +1,4 @@
+2805b18725b906ce11bc25155cfd2c601a367812a1019cb34eabe1f078aeaf8e  GomizPlayer-PRO-IPTV-Setup-2.0.14.exe
+c0234a35575bf39eb5148a9bfbb182762f07d9d24f840b14bd29a74fe115ccd3  GomizPlayer-PRO-IPTV-Portable-2.0.14.exe
+f0eca6efd452a06acd90622b7de93bcc0d554dca962b0ae3b1d4ac80279894c8  latest.yml
+79c9b9221cbdd3d91cef7d458054b5d8e93bd3b604a68ba3858bd658c4828170  portable-latest.yml
