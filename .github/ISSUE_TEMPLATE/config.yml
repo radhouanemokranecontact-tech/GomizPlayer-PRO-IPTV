@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability / ثغرة أمنية
+    url: https://github.com/radhouanemokranecontact-tech/GomizPlayer-PRO-IPTV/security/advisories/new
+    about: Report vulnerabilities privately. Do NOT open a public Issue. / أبلّغ بشكل خاص، ولا تفتح Issue عاماً.
+  - name: Security policy / سياسة الأمان
+    url: https://github.com/radhouanemokranecontact-tech/GomizPlayer-PRO-IPTV/blob/main/SECURITY.md
+    about: Scope, design measures and known limitations / النطاق والتدابير والقيود المعروفة

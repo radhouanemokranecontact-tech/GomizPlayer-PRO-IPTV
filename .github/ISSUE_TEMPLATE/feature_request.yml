@@ -1,0 +1,45 @@
+name: Feature request / اقتراح ميزة
+description: Suggest an improvement to the built player / اقتراح تحسين للمشغل
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository distributes **built binaries only** (closed-source). Please describe user-facing needs, not implementation details. Do not include provider URLs or credentials.
+        **هذا المستودع يوزّع النسخة المبنية فقط (مغلق المصدر). اذكر الحاجة من وجهة نظر المستخدم دون روابط مزوّدين أو بيانات دخول.**
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve? / ما المشكلة التي تحلّها؟
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behaviour / السلوك المقترح
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered / البدائل المدروسة
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / المجال
+      options:
+        - Playback / التشغيل
+        - EPG & Guide / الدليل
+        - Recording & Scheduler / التسجيل والجدولة
+        - Downloads / التنزيلات
+        - PRO Tools / أدوات PRO
+        - Interface & Languages / الواجهة واللغات
+        - Security & Updates / الأمان والتحديثات
+        - Other / أخرى
+    validations:
+      required: true

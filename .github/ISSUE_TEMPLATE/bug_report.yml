@@ -1,0 +1,86 @@
+name: Bug report / بلاغ خطأ
+description: Report a reproducible problem with the built player / الإبلاغ عن مشكلة قابلة للتكرار
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Privacy first / الخصوصية أولاً:** Never paste Xtream server URLs, usernames, passwords, tokens, signed stream URLs or private keys. Redact logs before attaching them.
+        **لا تُلصق روابط السيرفرات أو أسماء المستخدمين أو كلمات المرور أو التوكنز أو المفاتيح الخاصة. نظّف السجلات قبل إرفاقها.**
+        For security issues, use [private reporting](https://github.com/radhouanemokranecontact-tech/GomizPlayer-PRO-IPTV/security/advisories/new).
+
+  - type: input
+    id: version
+    attributes:
+      label: App version / إصدار المشغل
+      placeholder: "2.0.14 (Setup or Portable)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows build / إصدار Windows
+      options:
+        - Windows 11 (x64)
+        - Windows 10 (x64)
+        - Other / أخرى
+    validations:
+      required: true
+
+  - type: dropdown
+    id: engine
+    attributes:
+      label: Playback engine / محرك التشغيل
+      options:
+        - HLS.js
+        - Embedded MPV (libmpv)
+        - DASH.js
+        - MPEG-TS.js
+        - HTML5
+        - Not playback-related / غير متعلق بالتشغيل
+    validations:
+      required: true
+
+  - type: dropdown
+    id: source
+    attributes:
+      label: Source type / نوع المصدر
+      options:
+        - M3U / M3U8
+        - Xtream Codes
+        - Local file / ملف محلي
+        - No source / بدون مصدر
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / خطوات التكرار
+      description: Numbered steps, without any credentials or provider URLs.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual / المتوقع مقابل الفعلي
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Redacted logs / سجلات مُطهَّرة
+      description: Paste only redacted lines from Help → Export Diagnostics or Settings → System → Diagnostics.
+      render: text
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Confirmation / تأكيد
+      options:
+        - label: "I removed all credentials, tokens, signing keys and private provider URLs / حذفت كل كلمات المرور والتوكنز ومفاتيح التوقيع وروابط المزوّدين الخاصة"
+          required: true

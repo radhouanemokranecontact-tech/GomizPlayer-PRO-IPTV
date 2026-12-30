@@ -79,6 +79,9 @@ npm run release
 ```
 `npm run release` runs structure checks, typecheck, 49 contract/unit tests, Vite build, electron-builder, Ed25519 manifest signing, and final size/hash verification. The private signing key stays **outside** the repo (`../GomizSigning/update-private-key.pem` or `GOMIZ_UPDATE_PRIVATE_KEY`). Nothing is uploaded automatically.
 
+### Support & conduct
+Use the [bug report](https://github.com/radhouanemokranecontact-tech/GomizPlayer-PRO-IPTV/issues/new/choose) template and **redact all credentials and private provider URLs**; see [SECURITY.md](SECURITY.md) for private vulnerability reports and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) for community rules. Source code is closed; PRs are limited to docs/translations/checksums.
+
 ### License
 **Proprietary / All Rights Reserved** (`UNLICENSED`) — see [LICENSE](LICENSE). Bundled third-party components (mpv, FFmpeg, hls.js, mpegts.js, dash.js, Electron) remain under their own licenses.
 
@@ -139,6 +142,9 @@ npm ci
 npm run release
 ```
 يشغّل فحص البنية وTypeScript و49 اختباراً وبناء Vite وelectron-builder وتوقيع الملفات والتحقق النهائي، دون رفع أي شيء تلقائياً. يبقى مفتاح التوقيع الخاص **خارج المستودع** (`../GomizSigning/update-private-key.pem`).
+
+### الدعم والسلوك
+استخدم [قالب بلاغ الخطأ](https://github.com/radhouanemokranecontact-tech/GomizPlayer-PRO-IPTV/issues/new/choose) و**احذف كل بيانات الدخول وروابط المزوّدين الخاصة**؛ للثغرات الأمنية راجع [SECURITY.md](SECURITY.md)، ولقواعد المجتمع [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). الكود مغلق، وتُقبل PRs للتوثيق والترجمات والبصمات فقط.
 
 ### الترخيص
 **مغلق المصدر / جميع الحقوق محفوظة** (`UNLICENSED`) — راجع [LICENSE](LICENSE). المكوّنات الطرف الثالث (mpv، FFmpeg، hls.js، mpegts.js، dash.js، Electron) تخضع لتراخيصها الخاصة.
