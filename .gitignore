@@ -4,6 +4,7 @@ dist/
 *.log
 *.bak
 *.pem
+!docs/update-public-key.pem
 *.jks
 *.zip
 *.7z
