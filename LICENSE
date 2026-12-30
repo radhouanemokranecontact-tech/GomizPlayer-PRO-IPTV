@@ -1,0 +1,33 @@
+GomizPlayer PRO IPTV — All Rights Reserved / جميع الحقوق محفوظة
+==========================================================
+
+Copyright (c) 2026 Radhouane Mokrane.
+
+This software is proprietary and closed-source ("UNLICENSED").
+You may use and run the officially distributed binaries for personal,
+non-commercial use. You may NOT copy, modify, redistribute, decompile,
+or create derivative works of this software or its source code without
+prior written permission from the copyright holder.
+
+هذا البرنامج مغلق المصدر وجميع الحقوق محفوظة. يُسمح باستخدام النسخ
+الرسمية الموزّعة للاستعمال الشخصي، ويُمنع نسخها أو تعديلها أو إعادة
+توزيعها أو فكّ ترجمتها دون إذن كتابي مسبق من صاحب الحقوق.
+
+------------------------------------------------------------------
+Third-party components / مكوّنات طرف ثالث
+------------------------------------------------------------------
+The distributed package bundles third-party components that remain
+subject to their own licenses:
+
+- mpv / libmpv (GPLv2 or later): see vendor/mpv/LICENSE, vendor/mpv/NOTICE.txt
+  and vendor/mpv/LIBMPV-NOTICE.txt where included.
+- FFmpeg (GPL/LGPL depending on build): see vendor/ffmpeg/ffmpeg.exe.LICENSE
+  and vendor/ffmpeg/ffmpeg.exe.README.
+- hls.js, mpegts.js, dash.js: see src/renderer/public/vendor/*-LICENSE.md
+  and the bundled license headers.
+- Electron, Chromium, Node.js, React, koffi, js-yaml, electron-updater:
+  their respective license notices are included in the packaged
+  LICENSES.chromium.html and node_modules.
+
+Nothing in this file overrides the licenses of those third-party
+components.

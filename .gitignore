@@ -1,0 +1,16 @@
+node_modules/
+out/
+dist/
+*.log
+*.bak
+*.pem
+*.jks
+*.zip
+*.7z
+*.mp4
+.cleanup-*.zip
+.rollback-*.zip
+reports/
+tests/isolated/
+.vscode/
+.idea/
