@@ -28,6 +28,7 @@
 
 Install the **Setup** for classic installation and in-app self-updating, or run **Portable** with no installation (it checks `portable-latest.yml`, downloads the new portable beside your file after approval, and launches it).
 
+> **Integrity:** SHA-256 checksums of all four assets are in `SHA256SUMS.txt`. Vulnerabilities can be reported privately via [SECURITY.md](../SECURITY.md).
 > **SmartScreen:** Windows executables are **not Authenticode code-signed**; Windows may show an "unknown publisher" warning on first run. Update manifests are cryptographically signed and hash-verified.
 > **License:** Proprietary / All Rights Reserved (`UNLICENSED`) — see [LICENSE](../LICENSE). Bundled mpv, FFmpeg, hls.js, mpegts.js and dash.js keep their own licenses.
 
@@ -55,5 +56,6 @@ Install the **Setup** for classic installation and in-app self-updating, or run 
 | `latest.yml` (موقّع — تحديث Setup) | 472 B | `F0ECA6EFD452A06ACD90622B7DE93BCC0D554DCA962B0AE3B1D4AC80279894C8` |
 | `portable-latest.yml` (موقّع — تحديث Portable) | 478 B | `79C9B9221CBDD3D91CEF7D458054B5D8E93BD3B604A68BA3858BD658C4828170` |
 
+> **سلامة الملفات:** بصمات SHA-256 للأصول الأربعة في `SHA256SUMS.txt`، ويمكن الإبلاغ عن الثغرات بشكل خاص عبر [SECURITY.md](../SECURITY.md).
 > **تنبيه SmartScreen:** الملفات التنفيذية **غير موقّعة بشهادة Code Signing**، وقد يظهر تحذير «ناشر غير معروف» عند أول تشغيل؛ ملفات التحديث موقّعة ومتحقَّق من تجزئتها.
 > **الترخيص:** مغلق / جميع الحقوق محفوظة (`UNLICENSED`) — راجع [LICENSE](../LICENSE).

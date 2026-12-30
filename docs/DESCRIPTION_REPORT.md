@@ -32,5 +32,10 @@
 - كل الروابط في الوصف نسبية وتطابق الملفات الموجودة فعلياً.
 - **لم يُرفع أي شيء إلى GitHub**؛ هذه ملفات محلية جاهزة للمراجعة فقط.
 
+## 6.1) تحسينات الحوكمة المُضافة بعد المقارنة
+- `SECURITY.md`: سياسة أمان ثنائية اللغة، نطاق، إبلاغ خاص عبر GitHub Security Advisories، تدابير تصميمية، وقيود معروفة (غياب Authenticode).
+- `SHA256SUMS.txt` يُولَّد آلياً في `scripts/release.mjs` لكل أصول الإصدار الأربعة.
+- `.github/workflows/ci.yml` و`.github/workflows/release.yml`: فحص البنية وTypeScript و49 اختباراً وبناء Windows والتحقق من الأحجام/البصمات في CI، وتوقيع Manifest وتوليد Release عند دفع وسم `v*`، بصلاحيات دنيا وActions مثبّتة بـ SHA و`.github/workflows/release.yml` يستخدم Secret `GOMIZ_UPDATE_PRIVATE_KEY` خارج مساحة العمل.
+
 ## 7) ملاحظة قانونية
 الوصف يوضّح أن الترخيص **مغلق (All Rights Reserved / UNLICENSED)**، وأن ملفات Windows غير موقّعة بـ Authenticode (تحذير SmartScreen متوقع)، بينما ملفات التحديث موقّعة Ed25519 ومحمية بـ`sha512`.
