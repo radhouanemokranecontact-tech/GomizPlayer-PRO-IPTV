@@ -1,4 +1,4 @@
-# GomizPlayer PRO IPTV — v2.0.14
+# GomizPlayer PRO IPTV — v2.0.15
 
 [English](#english) · [العربية](#العربية) · [Full description & UI screenshots / الوصف الكامل ومعرض الواجهة](../README.md#screenshots)
 
@@ -7,7 +7,7 @@
 <a id="english"></a>
 ## English
 
-**GomizPlayer PRO IPTV v2.0.14** — a private, local-first IPTV desktop player for Windows x64 (Electron 45). Bring your own M3U / M3U8 playlists or Xtream Codes portal; no account, no bundled channels, telemetry off by default.
+**GomizPlayer PRO IPTV v2.0.15** — a private, local-first IPTV desktop player for Windows x64 (Electron 45). Bring your own M3U / M3U8 playlists or Xtream Codes portal; no account, no bundled channels, telemetry off by default.
 
 ### Highlights
 - **Playback engines**: hls.js, mpegts.js, dash.js, HTML5 native, and **embedded libmpv** (`koffi` + Win32 child HWND, `d3d11va` hardware decoding) — switch between HTML5/HLS and MPV in one click during playback.
@@ -21,10 +21,10 @@
 ### Assets
 | File | Size | SHA-256 |
 |---|---:|---|
-| `GomizPlayer-PRO-IPTV-Setup-2.0.14.exe` | 211.75 MB | `2805B18725B906CE11BC25155CFD2C601A367812A1019CB34EABE1F078AEAF8E` |
-| `GomizPlayer-PRO-IPTV-Portable-2.0.14.exe` | 194.49 MB | `C0234A35575BF39EB5148A9BFBB182762F07D9D24F840B14BD29A74FE115CCD3` |
-| `latest.yml` (signed, Setup updates) | 472 B | `F0ECA6EFD452A06ACD90622B7DE93BCC0D554DCA962B0AE3B1D4AC80279894C8` |
-| `portable-latest.yml` (signed, Portable updates) | 478 B | `79C9B9221CBDD3D91CEF7D458054B5D8E93BD3B604A68BA3858BD658C4828170` |
+| `GomizPlayer-PRO-IPTV-Setup-2.0.15.exe` | 211.75 MB | `7B6B5A46C31B821F8C7A762A74AE34B89FC0C4E4242859513240405E44EA71F6` |
+| `GomizPlayer-PRO-IPTV-Portable-2.0.15.exe` | 194.49 MB | `AEE4E808D514CE4C43674C59986140E107E6AB3634E7838729B88F91E5BA64A5` |
+| `latest.yml` (signed, Setup updates) | 472 B | `8163F877AB5D82538EB0B57898E8FB450CE2FDE4D03A2F33A8C45E55D0DB4605` |
+| `portable-latest.yml` (signed, Portable updates) | 478 B | `75B22E3945B021A466382F475EE90678396FD1EE1CED58B3EABA82925F6E617E` |
 
 Install the **Setup** for classic installation and in-app self-updating, or run **Portable** with no installation (it checks `portable-latest.yml`, downloads the new portable beside your file after approval, and launches it).
 
@@ -37,7 +37,7 @@ Install the **Setup** for classic installation and in-app self-updating, or run 
 <a id="العربية"></a>
 ## العربية
 
-**GomizPlayer PRO IPTV v2.0.14** — مشغّل IPTV خاص ومحلي لنظام Windows x64 (Electron 45). تضيف قوائم M3U/M3U8 أو بوابة Xtream Codes الخاصة بك؛ بلا حساب، بلا قنوات مضمّنة، والقياس عن بُعد معطّل افتراضياً.
+**GomizPlayer PRO IPTV v2.0.15** — مشغّل IPTV خاص ومحلي لنظام Windows x64 (Electron 45). تضيف قوائم M3U/M3U8 أو بوابة Xtream Codes الخاصة بك؛ بلا حساب، بلا قنوات مضمّنة، والقياس عن بُعد معطّل افتراضياً.
 
 ### أبرز الميزات
 - **محركات التشغيل**: hls.js وmpegts.js وdash.js وHTML5 و**libmpv مضمّن** (`koffi` + نافذة Win32 فرعية بفك ترميز عتادي `d3d11va`)، مع تبديل بنقرة واحدة بين HTML5/HLS وMPV أثناء التشغيل.
@@ -51,11 +51,12 @@ Install the **Setup** for classic installation and in-app self-updating, or run 
 ### الملفات
 | الملف | الحجم | SHA-256 |
 |---|---:|---|
-| `GomizPlayer-PRO-IPTV-Setup-2.0.14.exe` | 211.75 MB | `2805B18725B906CE11BC25155CFD2C601A367812A1019CB34EABE1F078AEAF8E` |
-| `GomizPlayer-PRO-IPTV-Portable-2.0.14.exe` | 194.49 MB | `C0234A35575BF39EB5148A9BFBB182762F07D9D24F840B14BD29A74FE115CCD3` |
-| `latest.yml` (موقّع — تحديث Setup) | 472 B | `F0ECA6EFD452A06ACD90622B7DE93BCC0D554DCA962B0AE3B1D4AC80279894C8` |
-| `portable-latest.yml` (موقّع — تحديث Portable) | 478 B | `79C9B9221CBDD3D91CEF7D458054B5D8E93BD3B604A68BA3858BD658C4828170` |
+| `GomizPlayer-PRO-IPTV-Setup-2.0.15.exe` | 211.75 MB | `7B6B5A46C31B821F8C7A762A74AE34B89FC0C4E4242859513240405E44EA71F6` |
+| `GomizPlayer-PRO-IPTV-Portable-2.0.15.exe` | 194.49 MB | `AEE4E808D514CE4C43674C59986140E107E6AB3634E7838729B88F91E5BA64A5` |
+| `latest.yml` (موقّع — تحديث Setup) | 472 B | `8163F877AB5D82538EB0B57898E8FB450CE2FDE4D03A2F33A8C45E55D0DB4605` |
+| `portable-latest.yml` (موقّع — تحديث Portable) | 478 B | `75B22E3945B021A466382F475EE90678396FD1EE1CED58B3EABA82925F6E617E` |
 
 > **سلامة الملفات:** بصمات SHA-256 للأصول الأربعة في `SHA256SUMS.txt`، ويمكن الإبلاغ عن الثغرات بشكل خاص عبر [SECURITY.md](../SECURITY.md).
 > **تنبيه SmartScreen:** الملفات التنفيذية **غير موقّعة بشهادة Code Signing**، وقد يظهر تحذير «ناشر غير معروف» عند أول تشغيل؛ ملفات التحديث موقّعة ومتحقَّق من تجزئتها.
 > **الترخيص:** مغلق / جميع الحقوق محفوظة (`UNLICENSED`) — راجع [LICENSE](../LICENSE).
+

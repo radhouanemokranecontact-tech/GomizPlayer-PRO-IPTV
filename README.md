@@ -2,7 +2,7 @@
 
 **A private, local-first IPTV desktop player for Windows — مشغّل IPTV محلي وخاص لنظام Windows**
 
-[English](#english) · [العربية](#العربية) · [Downloads / التحميل](https://github.com/radhouanemokranecontact-tech/GomizPlayer-PRO-IPTV/releases) · [Version 2.0.14]
+[English](#english) · [العربية](#العربية) · [Downloads / التحميل](https://github.com/radhouanemokranecontact-tech/GomizPlayer-PRO-IPTV/releases) · [Version 2.0.15]
 
 ---
 
@@ -66,8 +66,8 @@ GomizPlayer PRO IPTV is a modular Electron desktop player built for playing **yo
 ### Install & updates
 | File | Notes |
 |---|---|
-| `GomizPlayer-PRO-IPTV-Setup-2.0.14.exe` | Standard installer (optional path); self-updates via `latest.yml` |
-| `GomizPlayer-PRO-IPTV-Portable-2.0.14.exe` | Portable, no install; checks `portable-latest.yml`, downloads the new portable beside your file after approval, then launches it |
+| `GomizPlayer-PRO-IPTV-Setup-2.0.15.exe` | Standard installer (optional path); self-updates via `latest.yml` |
+| `GomizPlayer-PRO-IPTV-Portable-2.0.15.exe` | Portable, no install; checks `portable-latest.yml`, downloads the new portable beside your file after approval, then launches it |
 
 > **SmartScreen note:** Windows binaries are **not Authenticode code-signed**, so Windows may show an "unknown publisher" warning on first run. Update manifests are still cryptographically signed and hash-verified.
 
@@ -130,8 +130,8 @@ Use the [bug report](https://github.com/radhouanemokranecontact-tech/GomizPlayer
 ### التثبيت والتحديث
 | الملف | الملاحظة |
 |---|---|
-| `GomizPlayer-PRO-IPTV-Setup-2.0.14.exe` | تثبيت اختياري المسار، يتحدّث ذاتياً عبر `latest.yml` |
-| `GomizPlayer-PRO-IPTV-Portable-2.0.14.exe` | محمول بلا تثبيت، يتحقق من `portable-latest.yml` ويُنزّل النسخة الجديدة بجانب ملفك بعد موافقتك ثم يفتحها |
+| `GomizPlayer-PRO-IPTV-Setup-2.0.15.exe` | تثبيت اختياري المسار، يتحدّث ذاتياً عبر `latest.yml` |
+| `GomizPlayer-PRO-IPTV-Portable-2.0.15.exe` | محمول بلا تثبيت، يتحقق من `portable-latest.yml` ويُنزّل النسخة الجديدة بجانب ملفك بعد موافقتك ثم يفتحها |
 
 > **تنبيه SmartScreen:** ملفات Windows **غير موقّعة بشهادة Code Signing**، وقد يظهر تحذير «ناشر غير معروف» عند أول تشغيل؛ ملفات التحديث موقّعة ومُتحقَّق من تجزئتها.
 
@@ -148,3 +148,4 @@ npm run release
 
 ### الترخيص
 **مغلق المصدر / جميع الحقوق محفوظة** (`UNLICENSED`) — راجع [LICENSE](LICENSE). المكوّنات الطرف الثالث (mpv، FFmpeg، hls.js، mpegts.js، dash.js، Electron) تخضع لتراخيصها الخاصة.
+
